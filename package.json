@@ -1,0 +1,39 @@
+{
+  "name": "randevu-asistani",
+  "version": "1.0.0",
+  "description": "Esnaf için WhatsApp yapay zekâ randevu asistanı",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/furkqnzengin/uygulama.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/furkqnzengin/uygulama/issues"
+  },
+  "homepage": "https://github.com/furkqnzengin/uygulama#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}
