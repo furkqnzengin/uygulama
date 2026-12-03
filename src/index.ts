@@ -1,17 +1,12 @@
 import "./env.ts";
-import { config } from "./config.ts";
+import { config, site } from "./config.ts";
 import { initDb } from "./db.ts";
-import { startReminderLoop } from "./reminders.ts";
 import { createApp } from "./server.ts";
 
 initDb(config.databasePath);
-const app = createApp();
+if (config.adminPassword.length < 12) console.warn("Uyarı: ADMIN_PASSWORD ayarlı değil ya da 12 karakterden kısa; /yonetim kapalı.");
+if (!site.contactEmail) console.warn("Uyarı: CONTACT_EMAIL ayarlı değil; sitede iletişim adresi görünmeyecek.");
 
-app.listen(config.port, () => {
-  console.log(`${config.appName} çalışıyor: ${config.publicUrl} (port ${config.port})`);
-  if (config.sessionSecretIsEphemeral) console.warn("UYARI: SESSION_SECRET ayarlı değil; sunucu yeniden başlayınca oturumlar kapanır.");
-  if (!process.env.ANTHROPIC_API_KEY) console.warn("UYARI: ANTHROPIC_API_KEY ayarlı değil; asistan cevap veremez.");
-  if (!config.wa.accessToken) console.warn("Bilgi: WA_ACCESS_TOKEN ayarlı değil; WhatsApp mesajları gönderilmek yerine konsola yazılır.");
+createApp().listen(config.port, () => {
+  console.log(`${site.name} sitesi çalışıyor: http://localhost:${config.port}`);
 });
-
-startReminderLoop();

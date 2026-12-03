@@ -1,13 +1,12 @@
 {
-  "name": "randevu-asistani",
+  "name": "ders-arkadasim-site",
   "version": "1.0.0",
-  "description": "Esnaf için WhatsApp yapay zekâ randevu asistanı",
+  "description": "Yapay zekâ ders koçu uygulamasının tanıtım sitesi ve erken erişim listesi",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "tsx src/index.ts",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test test/*.test.ts",
-    "seed": "tsx scripts/seed.ts"
+    "test": "tsx --test test/*.test.ts"
   },
   "repository": {
     "type": "git",
@@ -21,7 +20,6 @@
   },
   "homepage": "https://github.com/furkqnzengin/uygulama#readme",
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.16.0",
     "express": "^5.3.0",
     "zod": "^4.6.7"
   },
