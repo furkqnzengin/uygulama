@@ -43,7 +43,7 @@ export function siteHeader(): SafeHtml {
       <a href="/#ogretmenler">Öğretmenler</a>
       <a href="/#fiyat">Fiyatlar</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="/#erken-erisim">Erken erişime katıl</a>
+    <a class="btn btn-primary btn-sm" href="/#erken-erisim"><span class="cta-long">Erken erişime katıl</span><span class="cta-short">Katıl</span></a>
   </div>
 </header>`;
 }
@@ -92,7 +92,7 @@ ${o.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
